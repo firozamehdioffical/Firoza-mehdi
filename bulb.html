@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Light Bulb Project</title>
+</head>
+<style>
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+</style>
+<body>
+   
+<h2>Light Bulb Control</h2>
+<p>Click the buttons to turn the light on or off.</p>
+
+
+<img id="myImage"src="https://www.w3schools.com/js/pic_bulboff.gif">
+<div>
+    <button onclick="turnOnLight()">Turn On</button>
+<button onclick="turnOffLight()">Turn Off</button>
+</div>
+
+    <script>
+       function turnOnLight() {
+            document.getElementById('myImage').src='https://www.w3schools.com/js/pic_bulbon.gif';
+         
+        }
+
+     function turnOffLight() {
+            document.getElementById('myImage').src='https://www.w3schools.com/js/pic_bulboff.gif';
+
+        }
+
+    </script>
+</body>
+</html>
